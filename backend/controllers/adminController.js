@@ -6,6 +6,8 @@ const asyncHandler = require('express-async-handler');
 // @desc    Get admin dashboard statistics
 // @route   GET /api/v1/admin/stats
 // @access  Private/Admin
+
+// this is command
 exports.getAdminStats = asyncHandler(async (req, res) => {
   const today = new Date();
   const startOfDay = new Date(today.getFullYear(), today.getMonth(), today.getDate());
