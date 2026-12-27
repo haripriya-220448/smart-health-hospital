@@ -1,0 +1,69 @@
+{
+  "sidebar": {
+    "dashboard": "డ్యాష్‌బోర్డ్",
+    "book_appointment": "అపాయింట్‌మెంట్ బుక్ చేయండి",
+    "my_appointments": "నా అపాయింట్‌మెంట్‌లు",
+    "visit_history": "సందర్శన చరిత్ర",
+    "medical_records": "మెడికల్ రికార్డులు",
+    "symptom_checker": "AI లక్షణాల తనిఖీ",
+    "my_profile": "నా ప్రొఫైల్",
+    "appointments": "అపాయింట్‌మెంట్‌లు",
+    "my_patients": "నా రోగులు",
+    "add_diagnosis": "రోగనిర్ధారణ జోడించండి",
+    "my_schedule": "నా షెడ్యూల్",
+    "manage_doctors": "వైద్యుల నిర్వహణ",
+    "manage_patients": "రోగుల నిర్వహణ",
+    "analytics": "అనలిటిక్స్",
+    "settings": "సెట్టింగ్‌లు",
+    "ai_tools": "AI సాధనాలు",
+    "ai_report_summary": "AI రిపోర్ట్ సారాంశం",
+    "logout": "లాగ్అవుట్",
+    "navigation": "నావిగేషన్",
+    "patient_portal": "రోగి పోర్టల్",
+    "doctor_portal": "వైద్యుల పోర్టల్",
+    "admin_panel": "అడ్మిన్ ప్యానెల్"
+  },
+  "navbar": {
+    "home": "హోమ్",
+    "doctors": "వైద్యులు",
+    "about": "మా గురించి",
+    "login": "లాగిన్",
+    "register": "రిజిస్టర్",
+    "search_placeholder": "అపాయింట్‌మెంట్‌లు, వైద్యుల కోసం వెతకండి...",
+    "notifications": "నోటిఫికేషన్లు"
+  },
+  "appointments": {
+    "subtitle": "మీ రాబోయే మరియు గత సంప్రదింపులను నిర్వహించండి",
+    "search_doctor_placeholder": "పేరు ద్వారా వైద్యుడిని వెతకండి...",
+    "search_results": "\"{{query}}\" కి సంబంధించి {{count}} అపాయింట్‌మెంట్‌లు కనుగొనబడ్డాయి",
+    "online_video_call": "ఆన్‌లైన్ వీడియో కాల్",
+    "in_person_visit": "నేరుగా సందర్శన",
+    "reason": "కారణం"
+  },
+  "medical_records": {
+    "subtitle": "మీ ఆరోగ్య చరిత్ర మరియు వైద్య పత్రాలను నిర్వహించండి",
+    "refresh": "రికార్డులను రిఫ్రెష్ చేయండి",
+    "medication_details": "మందుల వివరాలు"
+  },
+  "diagnosis": {
+    "subtitle": "రోగి సంప్రదింపు వివరాలు, లక్షణాలు మరియు మందుల వివరాలను రికార్డ్ చేయండి"
+  },
+  "booking": {
+    "subtitle": "మా నిపుణులైన వైద్యులతో సంప్రదింపులను షెడ్యూల్ చేయండి"
+  },
+  "common": {
+    "welcome": "మళ్లీ స్వాగతం",
+    "loading": "లోడ్ అవుతోంది...",
+    "error": "లోపం",
+    "success": "విజయం",
+    "save": "సేవ్ చేయండి",
+    "cancel": "రద్దు చేయండి",
+    "confirm": "ధృవీకరించండి",
+    "back": "వెనుకకు",
+    "next": "తదుపరి",
+    "view_original": "అసలైనది చూడండి",
+    "view_translated": "అనువదించబడినది చూడండి",
+    "success_booking": "అపాయింట్‌మెంట్ విజయవంతంగా బుక్ చేయబడింది!",
+    "clear_search": "వెతుకులాటను తీసివేయండి"
+  }
+}

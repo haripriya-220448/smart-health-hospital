@@ -1,0 +1,69 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "book_appointment": "Book Appointment",
+    "my_appointments": "My Appointments",
+    "visit_history": "Visit History",
+    "medical_records": "Medical Records",
+    "symptom_checker": "AI Symptom Checker",
+    "my_profile": "My Profile",
+    "appointments": "Appointments",
+    "my_patients": "My Patients",
+    "add_diagnosis": "Add Diagnosis",
+    "my_schedule": "My Schedule",
+    "manage_doctors": "Manage Doctors",
+    "manage_patients": "Manage Patients",
+    "analytics": "Analytics",
+    "settings": "Settings",
+    "ai_tools": "AI Tools",
+    "ai_report_summary": "AI Report Summary",
+    "logout": "Logout",
+    "navigation": "Navigation",
+    "patient_portal": "Patient Portal",
+    "doctor_portal": "Doctor Portal",
+    "admin_panel": "Admin Panel"
+  },
+  "navbar": {
+    "home": "Home",
+    "doctors": "Doctors",
+    "about": "About",
+    "login": "Login",
+    "register": "Register",
+    "search_placeholder": "Search appointments, doctors...",
+    "notifications": "Notifications"
+  },
+  "appointments": {
+    "subtitle": "Manage your upcoming and past consultations",
+    "search_doctor_placeholder": "Search doctor by name...",
+    "search_results": "Found {{count}} appointment{{count}} matching \"{{query}}\"",
+    "online_video_call": "Online Video Call",
+    "in_person_visit": "In-Person Visit",
+    "reason": "Reason"
+  },
+  "medical_records": {
+    "subtitle": "Manage your health history and medical documents",
+    "refresh": "Refresh Records",
+    "medication_details": "Medication Details"
+  },
+  "diagnosis": {
+    "subtitle": "Record patient consultation details, symptoms, and prescriptions"
+  },
+  "booking": {
+    "subtitle": "Schedule a consultation with our expert doctors"
+  },
+  "common": {
+    "welcome": "Welcome back",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "view_original": "View Original",
+    "view_translated": "View Translated",
+    "success_booking": "Appointment booked successfully!",
+    "clear_search": "Clear Search"
+  }
+}

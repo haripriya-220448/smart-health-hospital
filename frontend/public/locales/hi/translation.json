@@ -1,0 +1,69 @@
+{
+  "sidebar": {
+    "dashboard": "डैशबोर्ड",
+    "book_appointment": "अपॉइंटMENT बुक करें",
+    "my_appointments": "मेरे अपॉइंटमेंट",
+    "visit_history": "विजिट इतिहास",
+    "medical_records": "मेडिकल रिकॉर्ड",
+    "symptom_checker": "AI लक्षण जांच",
+    "my_profile": "मेरी प्रोफाइल",
+    "appointments": "अपॉइंटमेंट",
+    "my_patients": "मेरे मरीज",
+    "add_diagnosis": "निदान जोड़ें",
+    "my_schedule": "मेरा शेड्यूल",
+    "manage_doctors": "डॉक्टरों का प्रबंधन",
+    "manage_patients": "मरीजों का प्रबंधन",
+    "analytics": "एनालिटिक्स",
+    "settings": "सेटिंग्स",
+    "ai_tools": "AI टूल्स",
+    "ai_report_summary": "AI रिपोर्ट सारांश",
+    "logout": "लॉगआउट",
+    "navigation": "नेविगेशन",
+    "patient_portal": "मरीज पोर्टल",
+    "doctor_portal": "डॉक्टर पोर्टल",
+    "admin_panel": "एडमिन पैनल"
+  },
+  "navbar": {
+    "home": "होम",
+    "doctors": "डॉक्टर",
+    "about": "हमारे बारे में",
+    "login": "लॉगिन",
+    "register": "पंजीकरण",
+    "search_placeholder": "अपॉइंटमेंट, डॉक्टरों को खोजें...",
+    "notifications": "सूचनाएं"
+  },
+  "appointments": {
+    "subtitle": "अपने आगामी और पिछले परामर्शों का प्रबंधन करें",
+    "search_doctor_placeholder": "नाम से डॉक्टर खोजें...",
+    "search_results": "\"{{query}}\" के लिए {{count}} अपॉइंटमेंट मिले",
+    "online_video_call": "ऑनलाइन वीडियो कॉल",
+    "in_person_visit": "व्यक्तिगत रूप से मुलाकात",
+    "reason": "कारण"
+  },
+  "medical_records": {
+    "subtitle": "अपने स्वास्थ्य इतिहास और चिकित्सा दस्तावेजों का प्रबंधन करें",
+    "refresh": "रिकॉर्ड रिफ्रेश करें",
+    "medication_details": "दवा विवरण"
+  },
+  "diagnosis": {
+    "subtitle": "रोगी के परामर्श विवरण, लक्षण और नुस्खे रिकॉर्ड करें"
+  },
+  "booking": {
+    "subtitle": "हमारे विशेषज्ञ डॉक्टरों के साथ परामर्श का समय निर्धारित करें"
+  },
+  "common": {
+    "welcome": "वापसी पर स्वागत है",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "back": "पीछे",
+    "next": "आगे",
+    "view_original": "मूल देखें",
+    "view_translated": "अनुवादित देखें",
+    "success_booking": "अपॉइंटमेंट सफलतापूर्वक बुक किया गया!",
+    "clear_search": "खोज साफ करें"
+  }
+}
