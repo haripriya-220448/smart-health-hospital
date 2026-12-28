@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/smart-health-hospital/',
+  base: process.env.DEPLOY_BASE || '/smart-health-hospital/',
   server: {
     port: 3000,
     strictPort: true,  // ALWAYS use port 3000, fail if occupied

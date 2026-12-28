@@ -4,6 +4,7 @@ const cors = require('cors');
 const cookieParser = require('cookie-parser');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
+const path = require('path');
 const connectDB = require('./config/db');
 const appointmentAutoUpdateService = require('./services/appointmentAutoUpdateService');
 const cron = require('node-cron');
@@ -92,6 +93,9 @@ app.use('/api/v1/uploads', uploadRoutes);
 app.use('/api/v1/admin', adminRoutes);
 app.use('/api/v1/consent', consentRoutes);
 
+const frontendDist = path.resolve(__dirname, '../frontend/dist');
+app.use(express.static(frontendDist));
+
 // Health check endpoint
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', timestamp: new Date().toISOString() });
@@ -116,6 +120,13 @@ app.get('/api/v1/public/stats', async (req, res) => {
   } catch (error) {
     res.status(500).json({ success: false, data: { patients: 50, doctors: 20, appointments: 120, departments: 12 }});
   }
+});
+
+app.use((req, res, next) => {
+  if (req.method === 'GET' && !req.path.startsWith('/api/')) {
+    return res.sendFile(path.join(frontendDist, 'index.html'));
+  }
+  next();
 });
 
 // Error Handler Middleware
