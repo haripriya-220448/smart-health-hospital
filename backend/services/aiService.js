@@ -1,8 +1,8 @@
 const Groq = require('groq-sdk');
 
-const groq = new Groq({
-  apiKey: process.env.GROQ_API_KEY
-});
+const groq = process.env.GROQ_API_KEY
+  ? new Groq({ apiKey: process.env.GROQ_API_KEY })
+  : null;
 
 const MODEL = 'llama-3.3-70b-versatile';
 const MAX_TOKENS = 2048;
