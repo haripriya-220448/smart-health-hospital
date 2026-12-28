@@ -30,6 +30,17 @@ const app = express();
 
 // Security middleware - Helmet with custom config for dev
 app.use(helmet({
+  contentSecurityPolicy: {
+    directives: {
+      ...helmet.contentSecurityPolicy.getDefaultDirectives(),
+      'script-src': ["'self'", 'https://accounts.google.com', 'https://meet.jit.si'],
+      'frame-src': ["'self'", 'https://accounts.google.com', 'https://meet.jit.si'],
+      'connect-src': ["'self'", 'https://accounts.google.com', 'https://oauth2.googleapis.com', 'https://meet.jit.si', 'wss://meet.jit.si'],
+      'style-src': ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com', 'https://accounts.google.com'],
+      'img-src': ["'self'", 'data:', 'blob:', 'https://res.cloudinary.com', 'https://*.googleusercontent.com'],
+      'media-src': ["'self'", 'blob:', 'https://meet.jit.si'],
+    },
+  },
   crossOriginResourcePolicy: { policy: "cross-origin" },
   crossOriginOpenerPolicy: false // Allow Google OAuth postMessage
 }));
