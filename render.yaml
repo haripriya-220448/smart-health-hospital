@@ -3,7 +3,7 @@ services:
     name: neotherapy-hospital
     runtime: node
     plan: free
-    buildCommand: cd frontend && npm ci && DEPLOY_BASE=/ npm run build && cd ../backend && npm ci
+    buildCommand: cd frontend && npm ci --include=dev && DEPLOY_BASE=/ npm run build && cd ../backend && npm ci
     startCommand: cd backend && npm start
     healthCheckPath: /api/health
     envVars:
